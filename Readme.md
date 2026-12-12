@@ -1,4 +1,4 @@
-# Pizza Shop FAQ Agent 🍕
+# Pizza Shop FAQ Agent 
 
 A small RAG (Retrieval-Augmented Generation) agent built with plain Node.js. It answers customer questions using only the shop's facts, and says "I don't know" when it has no answer.
 
